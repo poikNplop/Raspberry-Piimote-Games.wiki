@@ -1,8 +1,8 @@
 # Welcome to the Raspberry-Piimote-Games wiki!
 ## General Info
 ### System Requirements
- * Python 2.7
- * (CWiid)[http://abstrakraft.org/cwiid/] (which I think needs Linux --- Raspberry Pis  
+ * [http://www.python.org](Python 2.7)
+ * [http://abstrakraft.org/cwiid/](CWiid) (which I think needs Linux --- Raspberry Pis  
 are perfect!)
  * Bluetooth
  * A Wiimote!
